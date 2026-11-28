@@ -1,0 +1,19 @@
+# generated outputs
+work/
+results/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.venv/
+.DS_Store
+
+# raw corpora are downloaded separately (see README)
+data/raw/
+
+# returned annotation sheets are supplied locally and never committed
+annotations/*
+!annotations/.gitkeep
