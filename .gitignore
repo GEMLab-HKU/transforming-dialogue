@@ -17,3 +17,10 @@ data/raw/
 # returned annotation sheets are supplied locally and never committed
 annotations/*
 !annotations/.gitkeep
+
+# human coding materials and annotation records are not publicly released
+*coder*.csv
+*annotation*.csv
+*reliability*.csv
+*screen_key*.csv
+coder_packets/
