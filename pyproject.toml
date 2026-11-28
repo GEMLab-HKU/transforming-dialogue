@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "transforming-dialogue"
 version = "1.0.0"
-description = "Construct validity of privacy-transformed tutoring dialogue: deterministic transformations, paired construct coding analysis, and adversary-aware record linkage."
+description = "Computational materials for a study of feedback/scaffold uptake, knowledge construction and record distinguishability under privacy-oriented dialogue transformations. Human annotation records are not released."
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = [
