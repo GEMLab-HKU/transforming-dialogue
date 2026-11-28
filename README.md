@@ -17,7 +17,7 @@
 
 This repository provides computational materials associated with the study. Human coding materials and individual annotation records are not publicly released due to collaborator-imposed data-sharing restrictions.
 
-Consequently, this repository does **not** contain the coding manual, coder sheets, coder assignments, individual annotation records, reliability data, or excerpts of the dialogue corpora. Analysis stages that need human annotations cannot be run from this repository alone (see [Scope of the released materials](#scope-of-the-released-materials)).
+The released code covers the four transformations, data verification, episode selection from frozen manifests, and the record-linkage and attack analyses, all of which run directly on the public corpora. The stages that map FU and KC outcomes read annotation files that remain with the authors; their code is included to document how the paper's analyses were carried out (see [Scope of the released materials](#scope-of-the-released-materials)).
 
 ## Overview
 
